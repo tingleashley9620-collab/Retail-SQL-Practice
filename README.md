@@ -1,1 +1,0 @@
-# Retail-SQL-Practice
